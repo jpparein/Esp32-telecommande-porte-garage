@@ -1,6 +1,6 @@
 # 13. L'histoire du projet
 
-[English version](en/13-project-history.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/13-project-history.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](13-histoire-du-projet.md)
 
 Pourquoi ce montage est ainsi, et ce qui a été essayé avant.
 

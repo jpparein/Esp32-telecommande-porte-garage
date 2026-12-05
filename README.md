@@ -1,87 +1,87 @@
-<h1 align="center">Commander sa porte de garage depuis un smartphone avec un ESP32</h1>
+<h1 align="center">Control a garage door from a smartphone with an ESP32</h1>
 
-<p align="center"><a href="README.en.md">English version</a></p>
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](README.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](README.fr.md)
 
-<p align="center"><img src="docs/images/photo-accueil.jpg" width="380" alt="Boîtier de commande installé, ESP32 fixé à sa gauche"></p>
+<p align="center"><img src="docs/images/photo-accueil.jpg" width="380" alt="Installed control unit, ESP32 fixed on its left"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ESP32-DevKit%20V1-1f6feb" alt="ESP32">
-<img src="https://img.shields.io/badge/relais-KY--019-0b6e8a" alt="Relais KY-019">
-<img src="https://img.shields.io/badge/Wi--Fi-r%C3%A9seau%20maison%20seul-2da44e" alt="Réseau maison">
-<img src="https://img.shields.io/badge/co%C3%BBt-%E2%89%88%2014%20%E2%82%AC-8957e5" alt="Coût 14 euros">
+<img src="https://img.shields.io/badge/relay-KY--019-0b6e8a" alt="KY-019 relay">
+<img src="https://img.shields.io/badge/Wi--Fi-home%20network%20only-2da44e" alt="Home network only">
+<img src="https://img.shields.io/badge/cost-%E2%89%88%20%E2%82%AC14-8957e5" alt="Cost about 14 euros">
 </p>
 
-Ce dépôt est un **tutoriel complet** : comment ouvrir et fermer une porte de garage motorisée depuis un téléphone (Android ou iPhone), sur le Wi-Fi de la maison, avec un ESP32, un relais et un capteur de lumière. Tout est expliqué pas à pas, avec les photos du montage réel, des schémas et le code commenté.
+This repository is a **complete tutorial**: how to open and close a motorised garage door from a phone (Android or iPhone), over the home Wi-Fi, with an ESP32, a relay and a light sensor. Everything is explained step by step, with photos of the real assembly, diagrams and the commented code. The guides are in English; the app interface itself (screenshots, on-screen texts) is in French.
 
-## Les guides, dans l'ordre
+## The guides, in order
 
 <table>
-<tr><td align="center" valign="top" width="33%"><a href="docs/00-fiche-de-cablage.md"><img src="docs/images/vignettes/00.jpg" width="260" alt="0. Fiche de câblage"><br><b>0. Fiche de câblage</b></a><br><sub>Couleurs des fils, broches</sub></td><td align="center" valign="top" width="33%"><a href="docs/01-principe-et-choix.md"><img src="docs/images/vignettes/01.jpg" width="260" alt="1. Principe et choix"><br><b>1. Principe et choix</b></a><br><sub>Pourquoi un relais</sub></td><td align="center" valign="top" width="33%"><a href="docs/02-materiel.md"><img src="docs/images/vignettes/02.jpg" width="260" alt="2. Matériel"><br><b>2. Matériel</b></a><br><sub>Pièces, prix, liens</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="docs/03-carte-moteur-et-bouton.md"><img src="docs/images/vignettes/03.jpg" width="260" alt="3. Carte et bouton"><br><b>3. Carte et bouton</b></a><br><sub>Repérer les pattes C et D</sub></td><td align="center" valign="top" width="33%"><a href="docs/04-branchements-esp32.md"><img src="docs/images/vignettes/04.jpg" width="260" alt="4. Branchements"><br><b>4. Branchements</b></a><br><sub>Relais et capteur sur la plaque</sub></td><td align="center" valign="top" width="33%"><a href="docs/05-souder-le-relais.md"><img src="docs/images/vignettes/05.jpg" width="260" alt="5. Relais"><br><b>5. Relais</b></a><br><sub>Soudure et contrôles</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="docs/06-programmer-l-esp32.md"><img src="docs/images/vignettes/06.jpg" width="260" alt="6. Programmer"><br><b>6. Programmer</b></a><br><sub>Arduino IDE, envoi, OTA</sub></td><td align="center" valign="top" width="33%"><a href="docs/07-premier-demarrage-et-utilisation.md"><img src="docs/images/vignettes/07.jpg" width="260" alt="7. Utilisation"><br><b>7. Utilisation</b></a><br><sub>Wi-Fi, code, appli</sub></td><td align="center" valign="top" width="33%"><a href="docs/08-https-reseau-maison.md"><img src="docs/images/vignettes/08.jpg" width="260" alt="8. HTTPS"><br><b>8. HTTPS</b></a><br><sub>Appli sur Android</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="docs/09-detecteur-mouvement-manuel.md"><img src="docs/images/vignettes/09.jpg" width="260" alt="9. Lumière"><br><b>9. Lumière</b></a><br><sub>Détecteur de mouvement manuel</sub></td><td align="center" valign="top" width="33%"><a href="docs/10-installation-dans-le-boitier.md"><img src="docs/images/vignettes/10.jpg" width="260" alt="10. Installation"><br><b>10. Installation</b></a><br><sub>Où poser quoi</sub></td><td align="center" valign="top" width="33%"><a href="docs/11-securite-et-limites.md"><img src="docs/images/vignettes/11.jpg" width="260" alt="11. Sécurité"><br><b>11. Sécurité</b></a><br><sub>Protégé / non protégé</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="docs/12-depannage.md"><img src="docs/images/vignettes/12.jpg" width="260" alt="12. Dépannage"><br><b>12. Dépannage</b></a><br><sub>Pannes et solutions</sub></td><td align="center" valign="top" width="33%"><a href="docs/13-histoire-du-projet.md"><img src="docs/images/vignettes/13.jpg" width="260" alt="13. Histoire"><br><b>13. Histoire</b></a><br><sub>Essais et choix</sub></td><td align="center" valign="top" width="33%"><a href="firmware/README.md"><img src="docs/images/vignettes/code.jpg" width="260" alt="Code"><br><b>Code</b></a><br><sub>Fichiers, routes, réglages</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="docs/en/00-wiring-reference.md"><img src="docs/images/vignettes/00.jpg" width="260" alt="0. Wiring reference"><br><b>0. Wiring reference</b></a><br><sub>Wire colours, pins</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/01-principle-and-choices.md"><img src="docs/images/vignettes/01.jpg" width="260" alt="1. Principle and choices"><br><b>1. Principle and choices</b></a><br><sub>Why a relay</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/02-parts.md"><img src="docs/images/vignettes/02.jpg" width="260" alt="2. Parts"><br><b>2. Parts</b></a><br><sub>Parts, prices, links</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="docs/en/03-control-unit-board.md"><img src="docs/images/vignettes/03.jpg" width="260" alt="3. Board and button"><br><b>3. Board and button</b></a><br><sub>Finding legs C and D</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/04-esp32-wiring.md"><img src="docs/images/vignettes/04.jpg" width="260" alt="4. Wiring"><br><b>4. Wiring</b></a><br><sub>Relay and sensor on the board</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/05-soldering-the-relay.md"><img src="docs/images/vignettes/05.jpg" width="260" alt="5. Relay"><br><b>5. Relay</b></a><br><sub>Soldering and checks</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="docs/en/06-programming-the-esp32.md"><img src="docs/images/vignettes/06.jpg" width="260" alt="6. Programming"><br><b>6. Programming</b></a><br><sub>Arduino IDE, upload, OTA</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/07-first-start-and-use.md"><img src="docs/images/vignettes/07.jpg" width="260" alt="7. Use"><br><b>7. Use</b></a><br><sub>Wi-Fi, code, app</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/08-https-home-network.md"><img src="docs/images/vignettes/08.jpg" width="260" alt="8. HTTPS"><br><b>8. HTTPS</b></a><br><sub>App on Android</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="docs/en/09-manual-movement-detector.md"><img src="docs/images/vignettes/09.jpg" width="260" alt="9. Light"><br><b>9. Light</b></a><br><sub>Manual movement detector</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/10-installation.md"><img src="docs/images/vignettes/10.jpg" width="260" alt="10. Installation"><br><b>10. Installation</b></a><br><sub>What goes where</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/11-security-and-limits.md"><img src="docs/images/vignettes/11.jpg" width="260" alt="11. Security"><br><b>11. Security</b></a><br><sub>Protected / not protected</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="docs/en/12-troubleshooting.md"><img src="docs/images/vignettes/12.jpg" width="260" alt="12. Troubleshooting"><br><b>12. Troubleshooting</b></a><br><sub>Failures and fixes</sub></td><td align="center" valign="top" width="33%"><a href="docs/en/13-project-history.md"><img src="docs/images/vignettes/13.jpg" width="260" alt="13. History"><br><b>13. History</b></a><br><sub>Tests and choices</sub></td><td align="center" valign="top" width="33%"><a href="firmware/README.en.md"><img src="docs/images/vignettes/code.jpg" width="260" alt="Code"><br><b>Code</b></a><br><sub>Files, routes, settings</sub></td></tr>
 </table>
 
-Une page de démonstration de l'interface (données d'exemple) est dans [`docs/demo/demo.html`](docs/demo/demo.html). GitHub n'en affiche que le code : pour la voir fonctionner, télécharger le fichier (bouton **Download raw file**) puis l'ouvrir dans un navigateur.
+A demo page of the interface (example data) is in [`docs/demo/demo.html`](docs/demo/demo.html). GitHub only shows its code: to see it working, download the file (**Download raw file** button) then open it in a browser.
 
-## Récupérer le projet
+## Getting the project
 
-- **Sans outil particulier** : sur la page du dépôt, bouton vert **Code**, puis **Download ZIP**. Décompresser l'archive ; le programme est dans `firmware/porte_garage/`. Les versions numérotées sont aussi téléchargeables dans l'onglet **Releases**.
-- **Avec Git** :
+- **No special tool needed**: on the repository page, green **Code** button, then **Download ZIP**. Unzip the archive; the program is in `firmware/porte_garage/`. Numbered versions can also be downloaded from the **Releases** tab.
+- **With Git**:
 
 ```powershell
 git clone https://github.com/jpparein/esp32-telecommande-porte-garage.git
 ```
 
-Le programme se compile et s'envoie ensuite à l'ESP32 comme indiqué dans le [guide 6](docs/06-programmer-l-esp32.md). Aucun mot de passe n'est à écrire dans le code : le Wi-Fi et le code secret se règlent depuis la page de configuration de l'ESP32.
+The program is then compiled and uploaded to the ESP32 as described in [guide 6](docs/en/06-programming-the-esp32.md). No password has to be written in the code: the Wi-Fi and the secret code are set from the ESP32 configuration page.
 
-## Installer l'application sur le téléphone
+## Installing the app on the phone
 
-L'« application » est une page web hébergée dans l'ESP32 : rien à télécharger dans un magasin d'applications. Une fois l'ESP32 sur le Wi-Fi de la maison ([guide 7](docs/07-premier-demarrage-et-utilisation.md)) :
+The "app" is a web page hosted in the ESP32: nothing to download from an app store. Once the ESP32 is on the home Wi-Fi ([guide 7](docs/en/07-first-start-and-use.md)):
 
-- **iPhone (Safari)** : ouvrir `http://esp-acces.local` (ou l'adresse IP), toucher **Partager**, puis **Sur l'écran d'accueil**.
-- **Android (Chrome)** : l'installation complète exige une adresse HTTPS ([guide 8](docs/08-https-reseau-maison.md)) ; menu **⋮**, puis **Installer l'application**. Sans HTTPS, seul un raccourci est possible.
+- **iPhone (Safari)**: open `http://esp-acces.local` (or the IP address), tap **Share**, then **Add to Home Screen**.
+- **Android (Chrome)**: full installation requires an HTTPS address ([guide 8](docs/en/08-https-home-network.md)); ⋮ menu, then **Install app**. Without HTTPS, only a shortcut is possible.
 
-Au premier accès, saisir le code secret et un prénom : le téléphone est ensuite mémorisé.
+On first access, enter the secret code and a first name: the phone is then remembered.
 
-![Du téléphone à la porte](docs/images/schema-architecture.svg)
+![From the phone to the door](docs/images/schema-architecture-en.svg)
 
-> **Référence de câblage** : [fiche de câblage](docs/00-fiche-de-cablage.md) (couleur de chaque fil, broche du module, broche de la plaque).
+> **Wiring reference**: [wiring reference](docs/en/00-wiring-reference.md) (colour of each wire, module pin, board pin).
 
-> **Pourquoi un relais plutôt qu'une copie de la télécommande ?** La copie radio de la télécommande d'origine a été testée avec un module CC1101 : elle est impossible, car la télécommande utilise un **code tournant** (rolling code, puce HCS300). Le code change à chaque appui et ne peut pas être rejoué. La commande passe donc par un relais en parallèle de l'interrupteur manuel. Voir [l'histoire du projet](docs/13-histoire-du-projet.md).
+> **Why a relay rather than a copy of the remote?** Copying the original remote by radio was tested with a CC1101 module: it is impossible, because the remote uses a **rolling code** (HCS300 chip). The code changes at every press and cannot be replayed. The command therefore goes through a relay in parallel with the manual switch. See [project history](docs/en/13-project-history.md).
 
-## Ce que fait le projet
+## What the project does
 
-- Une **page web hébergée dans l'ESP32** (installable comme une appli sur Android et sur iPhone) avec un bouton **Ouvrir** et un bouton **Fermer**.
-- Un **code secret** et un **prénom par téléphone** : l'historique dit qui a donné chaque ordre.
-- Un **historique de 100 évènements** gardé en mémoire (même après une coupure de courant), exportable en CSV.
-- Un **relais** branché en parallèle de l'interrupteur manuel du boîtier de commande : il fait exactement le même effet qu'un appui.
-- Un **capteur de lumière** posé près de l'ampoule du boîtier de commande : si la porte bouge sans ordre de l'appli (interrupteur manuel ou télécommande d'origine), l'historique note « Mouvement manuel ».
-- Un **mode simulation** pour tout tester sans faire bouger la porte.
-- Une **mise à jour sans câble** (OTA) et une **page de configuration** (Wi-Fi, code) sans fichier secret à écrire dans le code.
-- **Aucun accès depuis Internet** : la porte ne se commande que depuis le réseau de la maison.
+- A **web page hosted in the ESP32** (installable as an app on Android and iPhone) with an **Open** button and a **Close** button.
+- A **secret code** and a **first name per phone**: the history says who gave each command.
+- A **history of 100 events** kept in memory (even after a power cut), exportable as CSV.
+- A **relay** wired in parallel with the control unit manual switch: it has exactly the same effect as a press.
+- A **light sensor** placed next to the control unit lamp: if the door moves without an app command (manual switch or original remote), the history records "Mouvement manuel".
+- A **simulation mode** to test everything without moving the door.
+- A **wireless update** (OTA) and a **configuration page** (Wi-Fi, code) with no secret file to write in the code.
+- **No access from the Internet**: the door can only be commanded from the home network.
 
-## À qui s'adresse ce tutoriel
+## Who this tutorial is for
 
-À un débutant en électronique qui sait suivre une notice. Il faut savoir souder un fil fin, utiliser un multimètre (mesure de tension et test de continuité) et installer l'IDE Arduino. Chaque étape dit ce qu'il faut vérifier avant de passer à la suivante.
+A beginner in electronics who can follow instructions. It requires soldering a thin wire, using a multimeter (voltage measurement and continuity test) and installing the Arduino IDE. Each step says what to check before moving on.
 
-> **Attention : sécurité.** Une motorisation de porte est alimentée en 230 V. Ce montage ne touche **que la partie basse tension** (l'interrupteur manuel, environ 5 V), **courant coupé** pour toute soudure. Ne **jamais** contourner la cellule de sécurité de la motorisation. Lire le guide [Sécurité et limites](docs/11-securite-et-limites.md) avant de commencer.
+> **Warning: safety.** A door motorisation runs on 230 V. This assembly only touches the **low-voltage part** (the manual switch, about 5 V), **with the power off** for any soldering. **Never** bypass the motorisation's safety photocell. Read the [Security and limits](docs/en/11-security-and-limits.md) guide before starting.
 
-## Démarrage rapide
+## Quick start
 
-1. Rassembler le matériel ([guide 2](docs/02-materiel.md)).
-2. Brancher le relais et le capteur sur l'ESP32 ([guide 4](docs/04-branchements-esp32.md)) et tester **sans la motorisation**.
-3. Envoyer le programme ([guide 6](docs/06-programmer-l-esp32.md)), configurer le Wi-Fi et le code ([guide 7](docs/07-premier-demarrage-et-utilisation.md)).
-4. Tester en **mode simulation**, puis le relais seul (il doit cliquer).
-5. Seulement ensuite, souder le relais sur le bouton ([guide 5](docs/05-souder-le-relais.md)) et installer l'ensemble ([guide 10](docs/10-installation-dans-le-boitier.md)).
+1. Gather the parts ([guide 2](docs/en/02-parts.md)).
+2. Wire the relay and the sensor to the ESP32 ([guide 4](docs/en/04-esp32-wiring.md)) and test **without the motorisation**.
+3. Upload the program ([guide 6](docs/en/06-programming-the-esp32.md)), set the Wi-Fi and the code ([guide 7](docs/en/07-first-start-and-use.md)).
+4. Test in **simulation mode**, then the relay alone (it must click).
+5. Only then solder the relay to the button ([guide 5](docs/en/05-soldering-the-relay.md)) and install the assembly ([guide 10](docs/en/10-installation.md)).
 
-## Matériel testé
+## Hardware tested
 
-- ESP32 (module DevKit V1 à 30 broches, USB-C, puce CH340) sur plaque d'extension à rangées G/V/S.
-- Relais KY-019 (SRD-05VDC), capteur de lumière KY-018.
-- Motorisation de porte sectionnelle de marque Sectio-Tech (boîtier de commande au mur, moteur sur la porte), carte électronique « SPRINT IV » (réf. 11515 Rev K). **La carte peut être différente** : le guide 3 explique comment trouver le bouton à doubler.
+- ESP32 (DevKit V1 module, 30 pins, USB-C, CH340 chip) on an expansion board with G/V/S rows.
+- KY-019 relay (SRD-05VDC), KY-018 light sensor.
+- Sectio-Tech sectional door motorisation (wall control unit, motor on the door), "SPRINT IV" electronic board (ref. 11515 Rev K). **The board may be different**: guide 3 explains how to find the button to double.
 
-## Responsabilité
+## Responsibility
 
-Ce montage agit sur une porte motorisée : il est réalisé et utilisé sous la seule responsabilité de l'utilisateur. Avant toute utilisation, vérifier que la porte s'arrête bien sur un obstacle (cellule de sécurité). Les documents de ce dépôt sont fournis tels quels, sans garantie.
+This assembly acts on a motorised door: it is built and used under the user's sole responsibility. Before any use, check that the door stops properly on an obstacle (safety photocell). The documents in this repository are provided as is, without warranty.

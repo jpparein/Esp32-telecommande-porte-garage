@@ -1,6 +1,6 @@
 # 3. The control unit board and its manual switch
 
-[Version française](../03-carte-moteur-et-bouton.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](03-control-unit-board.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](../03-carte-moteur-et-bouton.md)
 
 > **Danger.** The control unit contains **230 V** (transformer lugs, mains part of the board). **Switch off the power** (circuit breaker) before opening the unit and for any soldering. Only the two legs of the micro-switch are to be touched: they are low voltage.
 

@@ -1,6 +1,6 @@
 # 3. La carte du boîtier de commande et son interrupteur manuel
 
-[English version](en/03-control-unit-board.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/03-control-unit-board.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](03-carte-moteur-et-bouton.md)
 
 > **Danger.** Le boîtier de commande contient du **230 V** (cosses du transformateur, partie secteur de la carte). **Couper le courant** (disjoncteur) avant d'ouvrir le boîtier et pour toute soudure. Seules les deux pattes du micro-interrupteur sont à toucher : elles sont en basse tension.
 

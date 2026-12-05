@@ -1,6 +1,6 @@
 # 5. Soldering the relay to the button
 
-[Version française](../05-souder-le-relais.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](05-soldering-the-relay.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](../05-souder-le-relais.md)
 
 > **Power off at the circuit breaker** for this whole step. Check with the multimeter or a lamp that the motorisation is no longer powered before touching the board.
 

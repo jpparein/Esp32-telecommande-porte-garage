@@ -1,6 +1,6 @@
 # The ESP32 program
 
-[Version française](README.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](README.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](README.md)
 
 Folder [`porte_garage/`](porte_garage). Board: **ESP32 Dev Module** (`esp32:esp32:esp32`), ESP32 core **3.3.12**. See [guide 6](../docs/en/06-programming-the-esp32.md) to compile and upload. Note: the program's on-screen texts and history labels are in French.
 

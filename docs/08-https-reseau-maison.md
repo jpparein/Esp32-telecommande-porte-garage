@@ -1,6 +1,6 @@
 # 8. Adresse HTTPS, réservée au réseau de la maison
 
-[English version](en/08-https-home-network.md)
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/08-https-home-network.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](08-https-reseau-maison.md)
 
 L'ESP32 parle en HTTP simple. Pour **installer l'appli comme une vraie application** sur Android (et avoir le cadenas), il faut une adresse **HTTPS**. Un « proxy inverse » est donc ajouté sur un serveur de la maison (ici un Raspberry Pi avec Docker). **Ce guide est facultatif.**
 
