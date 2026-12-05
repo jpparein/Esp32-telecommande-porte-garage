@@ -1,6 +1,6 @@
 # 8. HTTPS address, restricted to the home network
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](08-https-home-network.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](../08-https-reseau-maison.md)
+**[🇬🇧 English](08-https-home-network.md) · [🇫🇷 Français](../08-https-reseau-maison.md)**
 
 The ESP32 speaks plain HTTP. To **install the app as a real application** on Android (and get the padlock), an **HTTPS** address is needed. A "reverse proxy" is therefore added on a home server (here a Raspberry Pi with Docker). **This guide is optional.**
 

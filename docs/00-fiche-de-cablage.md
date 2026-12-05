@@ -1,6 +1,6 @@
 # Fiche de câblage
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/00-wiring-reference.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](00-fiche-de-cablage.md)
+**[🇬🇧 English](en/00-wiring-reference.md) · [🇫🇷 Français](00-fiche-de-cablage.md)**
 
 Référence de câblage de l'ensemble : couleurs des fils, broches des modules, broches de la plaque. **Débrancher l'ESP32 de l'USB avant toute intervention sur un fil.**
 

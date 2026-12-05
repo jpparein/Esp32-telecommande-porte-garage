@@ -1,6 +1,6 @@
 # 4. Branchements de l'ESP32
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/04-esp32-wiring.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](04-branchements-esp32.md)
+**[🇬🇧 English](en/04-esp32-wiring.md) · [🇫🇷 Français](04-branchements-esp32.md)**
 
 Le montage se réalise d'abord **hors installation** (en banc d'essai), sans toucher à la motorisation. Le relais, ses contacts « libres » et le capteur peuvent se tester séparément.
 

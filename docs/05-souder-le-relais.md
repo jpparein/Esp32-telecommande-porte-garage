@@ -1,6 +1,6 @@
 # 5. Souder le relais sur le bouton
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/05-soldering-the-relay.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](05-souder-le-relais.md)
+**[🇬🇧 English](en/05-soldering-the-relay.md) · [🇫🇷 Français](05-souder-le-relais.md)**
 
 > **Courant coupé au disjoncteur** pour toute cette étape. Vérifier avec le multimètre ou une lampe que la motorisation n'est plus alimentée avant de toucher la carte.
 

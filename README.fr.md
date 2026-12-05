@@ -1,6 +1,6 @@
 <h1 align="center">Commander sa porte de garage depuis un smartphone avec un ESP32</h1>
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](README.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](README.fr.md)
+**[🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md)**
 
 <p align="center"><img src="docs/images/photo-accueil.jpg" width="380" alt="Boîtier de commande installé, ESP32 fixé à sa gauche"></p>
 

@@ -1,6 +1,6 @@
 # 7. First start and use
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](07-first-start-and-use.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](../07-premier-demarrage-et-utilisation.md)
+**[🇬🇧 English](07-first-start-and-use.md) · [🇫🇷 Français](../07-premier-demarrage-et-utilisation.md)**
 
 > The app screenshots in this guide show the interface in French (the interface of the ESP32 program is in French).
 

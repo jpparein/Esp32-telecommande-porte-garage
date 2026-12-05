@@ -1,6 +1,6 @@
 # Le programme de l'ESP32
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](README.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](README.md)
+**[🇬🇧 English](README.en.md) · [🇫🇷 Français](README.md)**
 
 Dossier [`porte_garage/`](porte_garage). Carte : **ESP32 Dev Module** (`esp32:esp32:esp32`), cœur ESP32 **3.3.12**. Voir le [guide 6](../docs/06-programmer-l-esp32.md) pour compiler et envoyer.
 

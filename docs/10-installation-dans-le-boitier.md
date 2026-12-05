@@ -1,6 +1,6 @@
 # 10. Installation dans le boîtier de commande
 
-[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](en/10-installation.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](10-installation-dans-le-boitier.md)
+**[🇬🇧 English](en/10-installation.md) · [🇫🇷 Français](10-installation-dans-le-boitier.md)**
 
 ## Disposition
 
